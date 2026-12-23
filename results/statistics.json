@@ -1,0 +1,159 @@
+{
+ "n_subjects": 40,
+ "trials_per_subject": 45,
+ "chance_limit": 0.6444444444444445,
+ "accuracy": {
+  "CSP + LDA": {
+   "within": {
+    "mean": 0.6261111111111111,
+    "lo": 0.5805555555555555,
+    "hi": 0.6727777777777778,
+    "above_chance": 14
+   },
+   "cross_none": {
+    "mean": 0.605,
+    "lo": 0.566111111111111,
+    "hi": 0.6455555555555555,
+    "above_chance": 14
+   },
+   "cross_euclidean": {
+    "mean": 0.6622222222222222,
+    "lo": 0.6172222222222222,
+    "hi": 0.7083333333333334,
+    "above_chance": 21
+   },
+   "cross_online": {
+    "mean": 0.6622222222222222,
+    "lo": 0.6127777777777779,
+    "hi": 0.7105555555555556,
+    "above_chance": 21
+   }
+  },
+  "Tangent space + LR": {
+   "within": {
+    "mean": 0.6305555555555555,
+    "lo": 0.5894444444444444,
+    "hi": 0.6738888888888889,
+    "above_chance": 16
+   },
+   "cross_none": {
+    "mean": 0.6055555555555555,
+    "lo": 0.5594444444444444,
+    "hi": 0.6522361111111109,
+    "above_chance": 16
+   },
+   "cross_euclidean": {
+    "mean": 0.6322222222222222,
+    "lo": 0.595,
+    "hi": 0.6700138888888888,
+    "above_chance": 14
+   },
+   "cross_online": {
+    "mean": 0.6238888888888889,
+    "lo": 0.5866666666666667,
+    "hi": 0.6627777777777777,
+    "above_chance": 15
+   }
+  },
+  "EEGNet": {
+   "within": {
+    "mean": 0.5614814814814816,
+    "lo": 0.5364814814814814,
+    "hi": 0.5877824074074074,
+    "above_chance": 4
+   },
+   "cross_none": {
+    "mean": 0.5988888888888889,
+    "lo": 0.565,
+    "hi": 0.6348148148148148,
+    "above_chance": 10
+   },
+   "cross_euclidean": {
+    "mean": 0.6103703703703703,
+    "lo": 0.5738888888888889,
+    "hi": 0.649074074074074,
+    "above_chance": 15
+   },
+   "cross_online": {
+    "mean": 0.6118518518518519,
+    "lo": 0.5757407407407408,
+    "hi": 0.649449074074074,
+    "above_chance": 15
+   }
+  }
+ },
+ "tests": [
+  {
+   "comparison": "CSP + LDA: aligned vs not",
+   "difference": 0.057222222222222216,
+   "p": 0.0004986850049167221,
+   "p_holm": 0.005984220059000666
+  },
+  {
+   "comparison": "CSP + LDA: online vs full alignment",
+   "difference": -2.7755575615628915e-18,
+   "p": 0.9399169091535903,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "CSP + LDA: cross-subject aligned vs within-subject",
+   "difference": 0.036111111111111115,
+   "p": 0.015280618994508308,
+   "p_holm": 0.13752557095057477
+  },
+  {
+   "comparison": "Tangent space + LR: aligned vs not",
+   "difference": 0.02666666666666668,
+   "p": 0.04011774354588759,
+   "p_holm": 0.2808242048212131
+  },
+  {
+   "comparison": "Tangent space + LR: online vs full alignment",
+   "difference": -0.008333333333333331,
+   "p": 0.1132043699575405,
+   "p_holm": 0.679226219745243
+  },
+  {
+   "comparison": "Tangent space + LR: cross-subject aligned vs within-subject",
+   "difference": 0.0016666666666666705,
+   "p": 0.767120434708382,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "EEGNet: aligned vs not",
+   "difference": 0.011481481481481485,
+   "p": 0.3899927400161687,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "EEGNet: online vs full alignment",
+   "difference": 0.0014814814814814864,
+   "p": 0.736001133284238,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "EEGNet: cross-subject aligned vs within-subject",
+   "difference": 0.04888888888888889,
+   "p": 0.0025129065124929184,
+   "p_holm": 0.025129065124929184
+  },
+  {
+   "comparison": "Tangent space + LR vs CSP + LDA, cross-subject aligned",
+   "difference": -0.03,
+   "p": 0.032687296738751724,
+   "p_holm": 0.2614983739100138
+  },
+  {
+   "comparison": "EEGNet vs CSP + LDA, cross-subject aligned",
+   "difference": -0.05185185185185186,
+   "p": 0.0011144382533811175,
+   "p_holm": 0.012258820787192292
+  },
+  {
+   "comparison": "EEGNet vs Tangent space + LR, cross-subject aligned",
+   "difference": -0.02185185185185185,
+   "p": 0.17008811905543553,
+   "p_holm": 0.8504405952771776
+  }
+ ]
+}
