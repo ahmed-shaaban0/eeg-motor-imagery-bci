@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/ahmed-shaaban0/eeg-motor-imagery-bci/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmed-shaaban0/eeg-motor-imagery-bci/actions/workflows/tests.yml)
 
+*Self-study project, December 2026. The code was written with an AI coding assistant.*
+
 A brain-computer interface usually needs a calibration session for each new user. Can it be skipped by training on other people? And does aligning the signals, without any labels, make that work?
 
 The task is to tell imagined left-fist from right-fist movement in 64-channel EEG. Common Spatial Patterns, the Riemannian tangent space and both alignment methods are written from scratch in NumPy, and EEGNet in PyTorch.
